@@ -84,6 +84,6 @@ The size of the assets shouldn't be bigger than 32x32.
 
 # Guidelines for asset creation
 1. JSON Files
-We will first create a new file and name it as what you name ```spritedata = loadJSON('/assets/Akan.json');```.
+We will first create a new file and name it as what you name "(Red)'''Name of the spritedata'''.json" ```spritedata = loadJSON('/assets/Akan.json');```.
 
 2. Extra
