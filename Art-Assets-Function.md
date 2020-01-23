@@ -2,7 +2,8 @@
 The size of the assets shouldn't be bigger than 32x32.
 
 # How many frames?
- Every player frames have to have 8 sprites.
+ Every player movements have to have no less than 8 frames.
+![Example of a player's movement sprite sheet in a front view](file:///Users/nanemo00/Documents/GitHub/Advanced-Programming-Multiplayer-Game/static/assets/Akan%20Movements%2015.png)
 
 ```{"frames": [
   {
