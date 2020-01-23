@@ -5,5 +5,5 @@
 
 # Guidelines for asset creation
 1. JSON Files
-We will first create a new file and name it as what you name ```spritedata = loadJSON('/assets/Akan.json');```
+We will first create a new file and name it as what you name ```spritedata = loadJSON('/assets/Akan.json');```.
 2. Extra
